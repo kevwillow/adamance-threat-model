@@ -24,14 +24,14 @@ are published anyway. When the source opens, every one of them can be checked.
 
 | Document | Edited | Covers |
 | --- | --- | --- |
-| [THREAT_MODEL.md](THREAT_MODEL.md) | 2026-05-24 to 2026-09-27 | The control plane. Identity, enrollment, policy distribution, lateral movement, and the operators themselves. |
-| [THREAT_MODEL_agent_accounts.md](THREAT_MODEL_agent_accounts.md) | 2026-09-01 to 2026-09-27 | Accounts held by AI agents. Written assuming the agent can be talked into anything. |
-| [THREAT_MODEL_installer.md](THREAT_MODEL_installer.md) | 2026-09-01 to 2026-09-27 | The installer and the supply chain behind it, including the part nobody can engineer away. |
-| [THREAT_MODEL_audit_anchoring.md](THREAT_MODEL_audit_anchoring.md) | 2026-09-01 to 2026-09-27 | The audit chain and the copy that leaves the box. |
-| [THREAT_MODEL_session_recording.md](THREAT_MODEL_session_recording.md) | 2026-09-01 to 2026-09-27 | Recording privileged sessions, and the one deliberate exception. |
-| [THREAT_MODEL_samba_ad_dc.md](THREAT_MODEL_samba_ad_dc.md) | 2026-09-01 to 2026-09-26 | The optional module that makes adamance the domain itself. |
-| [THREAT_MODEL_network_modules.md](THREAT_MODEL_network_modules.md) | 2026-09-01 to 2026-09-27 | VPN, RADIUS and DNS. The modules that authenticate things adamance does not manage. |
-| [THREAT_MODEL_ad_integration.md](THREAT_MODEL_ad_integration.md) | 2026-09-01 to 2026-09-26 | Keeping the Active Directory you already run. |
+| [THREAT_MODEL.md](THREAT_MODEL.md) | 2026-05-24 to 2026-12-05 | The control plane. Identity, enrollment, policy distribution, lateral movement, and the operators themselves. |
+| [THREAT_MODEL_agent_accounts.md](THREAT_MODEL_agent_accounts.md) | 2026-09-01 to 2026-12-05 | Accounts held by AI agents. Written assuming the agent can be talked into anything. |
+| [THREAT_MODEL_installer.md](THREAT_MODEL_installer.md) | 2026-09-01 to 2026-12-05 | The installer and the supply chain behind it, including the part nobody can engineer away. |
+| [THREAT_MODEL_audit_anchoring.md](THREAT_MODEL_audit_anchoring.md) | 2026-09-01 to 2026-12-05 | The audit chain and the copy that leaves the box. |
+| [THREAT_MODEL_session_recording.md](THREAT_MODEL_session_recording.md) | 2026-09-01 to 2026-12-05 | Recording privileged sessions, and the one deliberate exception. |
+| [THREAT_MODEL_samba_ad_dc.md](THREAT_MODEL_samba_ad_dc.md) | 2026-09-01 to 2026-12-05 | The optional module that makes adamance the domain itself. |
+| [THREAT_MODEL_network_modules.md](THREAT_MODEL_network_modules.md) | 2026-09-01 to 2026-12-05 | VPN, RADIUS and DNS. The modules that authenticate things adamance does not manage. |
+| [THREAT_MODEL_ad_integration.md](THREAT_MODEL_ad_integration.md) | 2026-09-01 to 2026-12-05 | Keeping the Active Directory you already run. |
 
 The control plane model has been in revision since May 2026 and its header lists every review date.
 The seven subsystem models were added on 2026-09-01. Four of them, and the control plane model, were
@@ -47,6 +47,12 @@ contradiction it found that survived checking. What it found, and what was refus
 
 On 2026-09-27 the two copies were reconciled in both directions. This copy took the maintained copy's re-measurements it had missed, three of which correct statements
 it still printed as true. Each block says when it arrived here, and each replaced sentence is quoted.
+
+On 2026-12-05 all eight were re-measured against the code (`b57fdf3f8`). Rows the measurement found
+part-built moved to PARTIAL, each with the date it was measured. The agent rows now
+carry the 2026-11-03 decision that no TPM is required on an agent's host. Cells where this copy and
+the maintained copy had diverged were reconciled again, each marked "Reconciled 2026-12-05" with the
+replaced text quoted, and stale titles and citations were corrected with dated notes.
 
 ## Read the corrections first
 
