@@ -33,7 +33,7 @@ are published anyway. When the source opens, every one of them can be checked.
 | [THREAT_MODEL_network_modules.md](THREAT_MODEL_network_modules.md) | 2026-09-01 to 2026-12-05 | VPN, RADIUS and DNS. The modules that authenticate things adamance does not manage. |
 | [THREAT_MODEL_ad_integration.md](THREAT_MODEL_ad_integration.md) | 2026-09-01 to 2026-12-05 | Keeping the Active Directory you already run. |
 
-The control plane model has been in revision since May 2026 and its header lists every review date.
+The control plane model has been in revision since May 2026 and its history table lists every review date.
 The seven subsystem models were added on 2026-09-01. Four of them, and the control plane model, were
 corrected and extended on 2026-09-04, and five were corrected again on 2026-09-05. Each file repeats
 its own dates in its header.
@@ -48,8 +48,10 @@ contradiction it found that survived checking. What it found, and what was refus
 On 2026-09-27 the two copies were reconciled in both directions. This copy took the maintained copy's re-measurements it had missed, three of which correct statements
 it still printed as true. Each block says when it arrived here, and each replaced sentence is quoted.
 
-On 2026-12-05 all eight were re-measured against the code (`b57fdf3f8`). Rows the measurement found
-part-built moved to PARTIAL, each with the date it was measured. The agent rows now
+On 2026-12-05 all eight were brought level with the code at `b57fdf3f8` and with the maintained copy.
+None was a whole-document pass. Seven had rows added or re-measured, and rows the measurement found
+part-built moved to PARTIAL, each with the date it was measured; the Samba model changed wording
+only. The agent rows now
 carry the 2026-11-03 decision that no TPM is required on an agent's host. Cells where this copy and
 the maintained copy had diverged were reconciled again, each marked "Reconciled 2026-12-05" with the
 replaced text quoted, and stale titles and citations were corrected with dated notes.
